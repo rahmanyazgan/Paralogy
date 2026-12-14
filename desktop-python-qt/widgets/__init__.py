@@ -1,0 +1,1 @@
+"""Paralogy Desktop UI widgets."""

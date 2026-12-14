@@ -1,0 +1,70 @@
+{
+  "appName": "Paralogy",
+  "packageId": "com.rahmanyazgan.paralogy",
+  "backupVersion": "paralogy_backup_v1",
+  "brandBlue": "#3378D0",
+  "themes": {
+    "light": {
+      "bgCanvas": "#F4F7FC",
+      "bgSurface": "#FFFFFF",
+      "topBar": "#3378D0",
+      "topBarText": "#FFFFFF",
+      "accentBlue": "#3378D0",
+      "incomeColor": "#3378D0",
+      "expenseRed": "#E05A5A",
+      "transferColor": "#5B6F8A",
+      "textPrimary": "#222B38",
+      "textSecondary": "#66758A",
+      "divider": "#D6E1F0",
+      "pillBg": "#E6EFFB"
+    },
+    "dark": {
+      "bgCanvas": "#21252B",
+      "bgSurface": "#2A2F38",
+      "topBar": "#2D3644",
+      "topBarText": "#ECF1F8",
+      "accentBlue": "#4589E0",
+      "incomeColor": "#5398F0",
+      "expenseRed": "#EE7272",
+      "transferColor": "#8AA2C0",
+      "textPrimary": "#ECF1F8",
+      "textSecondary": "#9BA7B8",
+      "divider": "#3B4352",
+      "pillBg": "#313B4B"
+    }
+  },
+  "currencies": [
+    { "code": "TRY", "symbol": "₺", "name": "Türk Lirası" },
+    { "code": "USD", "symbol": "$", "name": "ABD Doları" },
+    { "code": "EUR", "symbol": "€", "name": "Euro" },
+    { "code": "GBP", "symbol": "£", "name": "İngiliz Sterlini" }
+  ],
+  "defaultAccounts": [
+    { "name": "Nakit", "icon": "cash", "initialBalance": 0.0 },
+    { "name": "Ödeme Kartı", "icon": "card", "initialBalance": 0.0 }
+  ],
+  "defaultCategories": {
+    "expense": [
+      { "name": "Spor", "icon": "sports", "color": "#4BA89C" },
+      { "name": "Ev", "icon": "home", "color": "#5C9CE6" },
+      { "name": "Eğlence", "icon": "entertainment", "color": "#E89D54" },
+      { "name": "Restoran", "icon": "restaurant", "color": "#6BB384" },
+      { "name": "Giyim", "icon": "clothes", "color": "#9E72B8" },
+      { "name": "Tuvalet malzemesi", "icon": "toiletry", "color": "#6D7AA8" },
+      { "name": "Ulaşım", "icon": "transport", "color": "#EE7B7B" },
+      { "name": "Araba", "icon": "car", "color": "#7A8599" },
+      { "name": "Hediyeler", "icon": "gift", "color": "#B39DA4" },
+      { "name": "Haberleşme", "icon": "phone", "color": "#9B86A8" },
+      { "name": "Sağlık", "icon": "health", "color": "#E05252" },
+      { "name": "Evcil Hayvanlar", "icon": "pets", "color": "#5CB08B" },
+      { "name": "Gıda", "icon": "food", "color": "#F080A8" },
+      { "name": "Taksi", "icon": "taxi", "color": "#E5A91A" },
+      { "name": "Faturalar", "icon": "bills", "color": "#D4AC2B" }
+    ],
+    "income": [
+      { "name": "Maaş", "icon": "salary", "color": "#3378D0" },
+      { "name": "Mevduatlar", "icon": "deposits", "color": "#4BA89C" },
+      { "name": "Tasarruf", "icon": "savings", "color": "#E57A9E" }
+    ]
+  }
+}

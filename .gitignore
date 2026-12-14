@@ -1,0 +1,52 @@
+# Build & Distribution artifacts
+dist/
+build/
+**/dist/
+**/build/
+**/out/
+**/bin/
+
+# Executables, Packages & Local Databases
+*.exe
+*.dll
+*.so
+*.dylib
+*.apk
+*.aab
+*.dex
+*.deb
+*.dmg
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Android & Gradle
+.gradle/
+**/.gradle/
+local.properties
+.cxx/
+**/.cxx/
+captures/
+*.hprof
+.externalNativeBuild/
+
+# IDE, Editor & OS
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
